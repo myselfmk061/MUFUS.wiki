@@ -163,8 +163,6 @@ Better security (Secure Boot)
 Future-proof
 MUFUS Auto-detects: GPT + NTFS ✅
 
-text
-
 
 ---
 
@@ -179,8 +177,6 @@ Legacy and UEFI both
 Maximum compatibility
 MUFUS Auto-detects: MBR + FAT32 ✅
 
-text
-
 
 ---
 
@@ -193,8 +189,6 @@ Better for large drives
 More reliable
 Better performance
 MUFUS Auto-detects: Based on ISO
-
-text
 
 
 ---
@@ -210,7 +204,6 @@ If Windows uses MBR:
 
 Check existing: Disk Management → Right-click disk → Properties
 
-text
 
 
 ---
@@ -225,7 +218,6 @@ Right-click on disk (not partition)
 Properties
 Volumes tab
 Partition style: MBR or GPT
-text
 
 
 **Method 2: Command Prompt**
@@ -235,7 +227,6 @@ Type: list disk
 Look for * in GPT column
 = GPT
 (blank) = MBR
-text
 
 
 ### Linux:
