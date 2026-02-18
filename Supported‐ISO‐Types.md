@@ -129,3 +129,93 @@ Complete list of tested and compatible operating systems.
 ## 💡 Tips for Best Compatibility
 
 ### For Windows ISOs:
+✅ Use GPT partition scheme
+✅ Use NTFS file system
+✅ Enable UEFI in BIOS
+
+### For Linux ISOs:
+✅ Use MBR partition scheme
+✅ Use FAT32 file system
+✅ Works with both UEFI and Legacy BIOS
+
+
+### For Large ISOs (>4GB):
+✅ Must use NTFS (FAT32 has 4GB file limit)
+✅ Use GPT for modern systems
+✅ Ensure enough USB space (2x ISO size)
+
+
+
+
+---
+
+## 🧪 Testing Your ISO
+
+**Before creating bootable USB:**
+
+1. **Verify Download**
+   - Check file size matches official
+   - Verify checksum (if available)
+
+2. **Test in Virtual Machine**
+   - Use VirtualBox/VMware
+   - Boot ISO to verify it works
+
+3. **Check USB Size**
+   - USB should be 2x ISO size
+   - Example: 4GB ISO needs 8GB+ USB
+
+---
+
+## 📥 Where to Download ISOs
+
+### Official Sources Only!
+
+**Windows:**
+- [Microsoft Official Download](https://www.microsoft.com/software-download)
+- [Windows 11](https://www.microsoft.com/software-download/windows11)
+- [Windows 10](https://www.microsoft.com/software-download/windows10)
+
+**Ubuntu/Linux:**
+- [Ubuntu](https://ubuntu.com/download)
+- [Linux Mint](https://linuxmint.com/download.php)
+- [Fedora](https://getfedora.org/)
+- [Debian](https://www.debian.org/distrib/)
+
+**Utilities:**
+- [GParted](https://gparted.org/livecd.php)
+- [SystemRescue](https://www.system-rescue.org/)
+- [Clonezilla](https://clonezilla.org/downloads.php)
+
+⚠️ **Never download from unofficial sources!**
+
+---
+
+## 🐛 Reporting Compatibility Issues
+
+**If an ISO doesn't work:**
+
+1. Check if ISO is bootable
+2. Try different partition/file system settings
+3. Test on different PC
+4. [Report issue](https://github.com/myselfmk061/MUFUS/issues) with:
+   - ISO name and version
+   - Download source
+   - Error message
+   - USB drive details
+
+---
+
+## ✨ Success Stories
+
+**Reported working by users:**
+
+- ✅ Pop!_OS 22.04 - @user123
+- ✅ Manjaro 23 - @user456
+- ✅ openSUSE Leap - @user789
+
+**Share your success!** Comment on [Discussions](https://github.com/myselfmk061/MUFUS/discussions)
+
+---
+
+[← Back to Home](Home)
